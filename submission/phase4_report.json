@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-kz3h3b6xpa-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-montini-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-edcda9",
+    "chat_replies": 3,
+    "instance": "d436f5a4",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to smouble as flaing itself and\nTo in the encountal my bild grave our likipo",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "24d33192",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
