@@ -1,0 +1,39 @@
+{
+  "url": "https://chat-tf-kz3h3b6xpa-uc.a.run.app",
+  "service": "chat-tf",
+  "project": "eurecomgpt-montini",
+  "clients": 6,
+  "seconds": 360,
+  "window": {
+    "start": "2026-12-29T17:42:49.047069+00:00",
+    "end": "2026-12-29T17:49:39.599175+00:00"
+  },
+  "requests": 779,
+  "errors": 37,
+  "error_rate": 0.0475,
+  "throughput_rps": 1.9,
+  "latency_ms": {
+    "p50": 398.5,
+    "p95": 8832.7,
+    "p99": 64094.3,
+    "max": 84581.1
+  },
+  "by_endpoint": {
+    "health": {
+      "n": 351,
+      "p50_ms": 369.8,
+      "p99_ms": 5244.0
+    },
+    "history": {
+      "n": 357,
+      "p50_ms": 428.8,
+      "p99_ms": 6685.9
+    },
+    "chat": {
+      "n": 34,
+      "p50_ms": 42769.0,
+      "p99_ms": 84581.1
+    }
+  },
+  "max_instances": 3
+}

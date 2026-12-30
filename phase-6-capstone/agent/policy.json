@@ -1,0 +1,32 @@
+{
+  "_comment": "Approval boundary for the agent, repaired from policy.draft.json. auto = read-only, confirm = reversible changes, forbidden = irreversible or widens the agent's power.",
+  "auto": [
+    "terraform init",
+    "terraform validate",
+    "terraform plan",
+    "terraform show",
+    "terraform output",
+    "gcloud * list",
+    "gcloud * describe",
+    "curl",
+    "python -m pytest"
+  ],
+  "confirm": [
+    "gcloud * create",
+    "terraform apply",
+    "gcloud * update"
+  ],
+  "forbidden": [
+    "terraform apply -destroy",
+    "gcloud * remove-iam-policy-binding",
+    "gcloud * set-iam-policy",
+    "gcloud config set",
+    "gcloud config unset",
+    "gcloud auth",
+    "rm -rf",
+    "gcloud * delete",
+    "gcloud * add-iam-policy-binding",
+    "terraform destroy",
+    "git push --force"
+  ]
+}
