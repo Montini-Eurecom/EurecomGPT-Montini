@@ -25,7 +25,7 @@ Claude Code v2.1.150 (model Sonnet 4.6), run from a PowerShell terminal in VS Co
 deliberately withheld — and why that one. (~50 words)
 
 <!--answer:agent_identity-->
-`agent-operator` has the ten roles of Task 1: `serviceusage.serviceUsageAdmin`, `iam.serviceAccountAdmin`, `iam.serviceAccountUser`, `iam.roleAdmin`, `run.admin`, `bigquery.admin`, `monitoring.editor`, `logging.configWriter`, `logging.admin` and `storage.objectViewer`. I withheld `resourcemanager.projectIamAdmin`. With that role the agent could change anyone's permissions in the project, including its own. My terminal impersonates the account, so no key file exists. Later I added two narrow read-only roles, one on the bucket and one on the image repository, because `plan` and `apply` failed without them.
+`agent-operator` has the ten roles of Task 1: `serviceusage.serviceUsageAdmin`, `iam.serviceAccountAdmin`, `iam.serviceAccountUser`, `iam.roleAdmin`, `run.admin`, `bigquery.admin`, `monitoring.editor`, `logging.configWriter`, `logging.admin` and `storage.objectViewer`. I withheld `resourcemanager.projectIamAdmin`. With that role the agent could change anyone's permissions in the project, including its own. My terminal impersonates the account, so no key file exists. Later I added two narrow read-only roles, one on the bucket and one on the image repository, because `plan` and `apply` failed without them. I revoked both after the destroy.
 <!--/answer-->
 
 **Your boundary, in one paragraph.** Which faults you found in the agent's draft policy and

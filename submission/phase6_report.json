@@ -73,5 +73,9 @@
       }
     },
     "max_instances": 3
+  },
+  "destroyed": {
+    "resources_remaining": 0,
+    "chat_url_status": 404
   }
 }
